@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanilla js Assigment</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/vanilla-js-calendar"></script>
+    <script src="./vanilla.js"></script>
+</head>
+
+<body>
+
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            user-select: none;
+        }
+
+        body,
+        html {
+            width: 100%;
+            height: 100vh;
+            background-color: black;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        h1 {
+            width: 100%;
+            height: 150px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 50px;
+            color: rgb(216, 209, 127);
+        }
+
+        .uper-div {
+            width: 90%;
+        }
+
+        .uper-show {
+            width: 100%;
+            height: 400px;
+            background-color: rgba(0, 0, 0, 0.385);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .uper-label {
+            width: 100%;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+
+        label {
+            font-size: 40px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        input {
+            width: 300px;
+            font-size: 25px;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: none;
+            background: none;
+            border: none;
+            outline: none;
+            border-bottom: 1px solid rgb(196, 168, 105);
+            color: rgb(196, 168, 105);
+            text-transform: capitalize;
+            padding-left: 10px;
+        }
+
+        .show-weather {
+            width: 300px;
+            height: 150px;
+            display: flex;
+            justify-content: center;
+            align-items: end;
+        }
+
+        img {
+            width: 300px;
+        }
+
+        .uper-img {
+            width: 500px;
+            height: 200px;
+            /* background-color: red; */
+        }
+
+        #weather {
+            font-size: 50px;
+            color: rgb(196, 168, 105);
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+
+        .uper-img {
+            width: 100%;
+            height: 300px;
+            display: flex;
+            justify-content: center;
+        }
+
+        button {
+            width: 30px;
+            height: 30px;
+            background-color: black;
+            border: none;
+            border-radius: 4px;
+
+        }
+
+        button:hover {
+            border: 1px solid white;
+            box-shadow: 0px 0px 10px white;
+        }
+
+        i {
+            color: rgb(173, 136, 61);
+            font-size: 20px;
+        }
+    </style>
+
+    <!-- Vanilla js create some like card -->
+
+  <h1>Weather App</h1>
+<div class="uper-div">
+    <div class="uper-label">
+        <form id="weatherForm">
+            <label class="label-weather">Enter Your City & State</label>
+            <input type="text" placeholder="Enter Your City & State" autofocus id="cityName">
+            <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+    </div>
+    <br>
+    <div class="uper-show">
+        <div class="show-weather">
+            <div id="weather">0</div>
+        </div>
+        <div class="uper-img">
+            <img id="wImg" src="./warm.png" alt="weather">
+        </div>
+    </div>
+</div>
+
+
+    <script>
+
+    </script>
+
+</body>
+
+</html>
